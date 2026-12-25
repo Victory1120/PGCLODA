@@ -1,0 +1,29 @@
+{
+  "setting": "random",
+  "repeat": 5,
+  "fold": 1,
+  "train": 21086,
+  "validation": 2342,
+  "test": 5858,
+  "AUROC": 0.9983774410216714,
+  "AUPRC": 0.9984480848654309,
+  "F1": 0.9812166120971911,
+  "Accuracy": 0.9813929668828952,
+  "Recall": 0.9720040969614203,
+  "Precision": 0.9906054279749478,
+  "best_epoch": 78,
+  "last_epoch": 103,
+  "best_val_loss": 0.06231022626161575,
+  "seed": 543,
+  "source_id": "full",
+  "source_sha256": "5279a21d8ecaa1ba1a132fbcd633942eeb163d08d3c3c6354d3360188aa30612",
+  "source_manifest": "e9bc2945f6b41c203d802922a392e0883d92c6e872fed3ddf569dfb704a7d871",
+  "environment": {
+    "python": "3.9.19",
+    "numpy": "1.24.3",
+    "torch": "2.1.2+cu118",
+    "cuda": "11.8",
+    "gpu": "0",
+    "hardware": "NVIDIA GeForce RTX 3090"
+  }
+}

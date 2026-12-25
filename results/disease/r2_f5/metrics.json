@@ -1,0 +1,29 @@
+{
+  "setting": "disease",
+  "repeat": 2,
+  "fold": 5,
+  "train": 21137,
+  "validation": 2278,
+  "test": 5871,
+  "macro_AP": 0.6053230070181272,
+  "AUROC": 0.9249438330029848,
+  "AUPRC": 0.922816473371242,
+  "F1": 0.7909757038179714,
+  "Accuracy": 0.8153636518480668,
+  "Recall": 0.6985694822888283,
+  "Precision": 0.9115555555555556,
+  "best_epoch": 23,
+  "last_epoch": 48,
+  "best_val_loss": 0.4457710385322571,
+  "seed": 247,
+  "source_id": "D5",
+  "source_sha256": "38c98db8d07b4e9cfc390cea41e8e3db60c3187341a0a25c3bbc9eb7d8ef0ef6",
+  "source_manifest": "86a521fb1d8b547aa92a989faedf1027671e2ac0103315d8144df04ad4d81ef7",
+  "environment": {
+    "python": "3.9.19",
+    "torch": "2.1.2+cu118",
+    "cuda": "11.8",
+    "hardware": "NVIDIA GeForce RTX 3090",
+    "numpy": "1.24.3"
+  }
+}

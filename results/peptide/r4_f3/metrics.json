@@ -1,0 +1,29 @@
+{
+  "setting": "peptide",
+  "repeat": 4,
+  "fold": 3,
+  "train": 21103,
+  "validation": 2346,
+  "test": 5837,
+  "macro_AP": 0.8551657572439558,
+  "AUROC": 0.992147608016031,
+  "AUPRC": 0.9931264111073577,
+  "F1": 0.9626266154383514,
+  "Accuracy": 0.963337330820627,
+  "Recall": 0.9477303988995873,
+  "Precision": 0.9779985805535841,
+  "best_epoch": 161,
+  "last_epoch": 186,
+  "best_val_loss": 0.15228670835494995,
+  "seed": 445,
+  "source_id": "P5",
+  "source_sha256": "ab533b8c0288d1d6d3a143788fa93834f4bbed11720f9a59acbf32f6411b0b4d",
+  "source_manifest": "20220d3a0f3787580bf16b24c2c9aaf99ca224e8a563ba89e5c3424f4f60775a",
+  "environment": {
+    "python": "3.9.19",
+    "torch": "2.1.2+cu118",
+    "cuda": "11.8",
+    "hardware": "NVIDIA GeForce RTX 3090",
+    "numpy": "1.24.3"
+  }
+}
